@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upprustningen Sports Club</title>
+    <link rel="stylesheet" href="blimedlem.css" />
+  </head>
+  <body>
+    <!-- Навигация -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="club_logo1.webp" alt="Upprustningen Sports Club" />
+        <span>Upprustningen Sports Club</span>
+      </div>
+      <nav>
+        <ul>
+          <a href="index.html">Hem</a>
+          <a href="omoss.html">Om oss</a>
+          <a href="schema.html">Schema</a>
+          <li><a href="priser.html">Priser</a></li>
+          <a href="#kontakt">Kontakt</a>
+          <a href="#faq">FAQ</a>
+        </ul>
+      </nav>
+      <a href="blimedlem.html" class="blue-btn">Bli medlem</a>
+    </header>
+
+    <!-- Заголовок -->
+    <section class="hero hero-small">
+      <h1>Ansökan om medlemskap</h1>
+    </section>
+
+    <!-- Форма -->
+    <section class="form-section">
+      <div class="form-card">
+        <h2>Registrera dig</h2>
+        <p class="form-subtitle">
+          Var vänlig fyll i formuläret för att bli medlem (OBS! Du behöver inte
+          registrera dig för att provträna.)
+        </p>
+
+        <form action="send.php" method="post">
+          <!-- Имя -->
+          <label for="full_name">För- och efternamn</label>
+          <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            placeholder="Fyll i ditt namn *"
+            required
+          />
+
+          <!-- Персональный номер -->
+          <label for="personnummer">Personnummer</label>
+          <input
+            type="text"
+            id="personnummer"
+            name="personnummer"
+            placeholder="(ÅÅÅÅMMDDNNNN) *"
+            required
+          />
+          <small
+            >Personnumret måste vara 12 siffror och skrivas utan
+            mellanslag.</small
+          >
+
+          <!-- Телефон -->
+          <label for="mobile">Telefonnummer</label>
+          <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="Fyll i ditt telefonnummer *"
+            required
+          />
+
+          <!-- Эл -->
+          <label for="email">E-post</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Fyll i din e-postadress *"
+            required
+          />
+
+          <!-- Адрес -->
+          <label for="address">Adress</label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            placeholder="Fyll i din adress *"
+            required
+          />
+
+          <!-- Postadress (t.ex. ort) -->
+          <label for="postadress">Postadress</label>
+          <input
+            type="text"
+            id="postadress"
+            name="postadress"
+            placeholder="Fyll i din postadress (t.ex. ort) *"
+            required
+          />
+
+          <!-- Пол -->
+          <label>Kön</label>
+          <div class="radio-group">
+            <label
+              ><input type="radio" name="gender" value="Man" required />
+              Man</label
+            >
+            <label
+              ><input type="radio" name="gender" value="Kvinna" /> Kvinna</label
+            >
+          </div>
+
+          <!-- Вид спорта -->
+          <label>Vilken idrott vill du börja på? *</label>
+          <div class="radio-group">
+            <label
+              ><input type="radio" name="sport" value="boxning" required />
+              Boxning</label
+            >
+            <label
+              ><input type="radio" name="sport" value="brottning" /> Olympisk
+              brottning</label
+            >
+            <label><input type="radio" name="sport" value="bjj" /> BJJ</label>
+            <label
+              ><input type="radio" name="sport" value="fys" /> Fys & Kondition
+              träningar</label
+            >
+          </div>
+
+          <!-- Дата -->
+          <label for="visit_date">Vilket datum vill du provträna?</label>
+          <input type="date" id="visit_date" name="visit_date" required />
+
+          <!-- Кнопка -->
+          <button type="submit" class="btn-primary">Skicka ansökan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer id="site-footer" class="footer">
+      <div class="footer__inner container">
+        <div class="footer__col footer__brand">
+          <a class="footer__logo" href="/">
+            <img src="club_logo1.webp" alt="Upprustningen Sports Club" />
+            <span>Upprustningen Sports Club</span>
+          </a>
+          <p>
+            Vi är en kampsportsklubb i Järva. En trygg, rolig och utvecklande
+            miljö för alla nivåer.
+          </p>
+          <a class="btn btn--primary" href="/bli-medlem">Bli medlem</a>
+        </div>
+
+        <nav class="footer__col">
+          <h4>Snabblänkar</h4>
+          <ul class="footer__list">
+            <li><a href="/">Hem</a></li>
+            <li><a href="omoss.html">Om oss</a></li>
+            <li><a href="schema.html">Schema</a></li>
+            <li><a href="priser.html">Priser</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h4>Kontakt</h4>
+          <ul class="footer__list footer__contact">
+            <li>
+              <a href="mailto:info@upprustningensc.nu"
+                >info@upprustningensc.nu</a
+              >
+            </li>
+            <li>
+              <a
+                target="_blank"
+                href="https://maps.google.com/?q=Lofotengatan 36, Husby, Stockholm"
+                >Fryshuset Husby, Lofotengatan&nbsp;36</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Följ oss</h4>
+          <a href="schema.html">Se schema →</a>
+        </div>
+      </div>
+
+      <div class="footer__bar">
+        <div class="container footer__bar-inner">
+          <p>© <span id="year"></span> Upprustningen Sports Club</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
